@@ -1,0 +1,15 @@
+Project: AI Study Assistant
+
+Version 1 Features:
+- User Login/Register
+- Upload PDF Notes
+- Store Notes
+- Ask Questions About Notes
+- AI Summary Generation
+- Quiz Generation
+
+Tech Stack:
+- Frontend: React
+- Backend: Spring Boot
+- Database: PostgreSQL
+- AI: Gemini API
